@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The plugin is now on the Checkmk Exchange (exchange.checkmk.com) as oposs-nfm-t, and every release reaches it on its own. Checkmk reviews each upload before the Exchange shows it.
+
 ### Fixed
 
 ## 2.3.0 - 2026-11-11
