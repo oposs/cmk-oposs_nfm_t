@@ -16,5 +16,6 @@
   ],
   "release_assets": [
     "oposs_nfm_t-*.mkp"
-  ]
+  ],
+  "checkmk_exchange_icon": "Networking"
 }
